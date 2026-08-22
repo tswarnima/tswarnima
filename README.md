@@ -24,7 +24,7 @@
 ### 🔗 Portfolio & Contact
 - 📧 Email: **tswarnima333@gmail.com**
 - 🧾 Resume: [Click to View](https://drive.google.com/file/d/1w8S_Z7g2KM3IrRIHyLrB6l9VkcHoJg2w/view?usp=sharing)
-- 💼 LinkedIn: [linkedin.com/in/amrit04](https://www.linkedin.com/in/swarnima-t04/)
+- 💼 LinkedIn: [Swarnima](https://www.linkedin.com/in/swarnima-t04/)
 
 ---
 

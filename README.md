@@ -3,7 +3,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&pause=1000&color=0D47A1&center=true&vCenter=true&width=700&lines=Hi+I'm+Swarnima+Tripathi!;Welcome+to+my+GitHub+profile!" />
 </p>
 
-<h2 align="center">🚀 Full Stack Developer | IoT & Embedded | Lifelong Learner 🎓</h2>
+<h2 align="center">🚀 Full Stack Developer | Open Source Enthusiast | Lifelong Learner 🎓</h2>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=tswarnima&label=Profile%20views&color=0e75b6&style=flat" alt="tswarnima" />
@@ -14,32 +14,24 @@
 ### 🌱 Currently Learning
 
 ```diff
++ Node.js
 + Docker
-+ Data Structures & Algorithms
++ MongoDB
 ```
-
----
-
-### 🚀 Projects
-
-- **EduDocs Portal** – MERN-based document management system with JWT authentication and role-based access
-- **GharKaKhana** – MERN home-food ordering platform with subscriptions and delivery tracking
-- **Voice-Controlled Wheelchair** – Arduino, Bluetooth and motor driver based assistive mobility prototype (in progress)
-- **IoT Water Quality Monitoring** – ESP32-based multi-parameter monitoring system
 
 ---
 
 ### 🔗 Portfolio & Contact
 - 📧 Email: **tswarnima333@gmail.com**
 - 🧾 Resume: [Click to View](https://drive.google.com/file/d/1w8S_Z7g2KM3IrRIHyLrB6l9VkcHoJg2w/view?usp=sharing)
-- 💼 LinkedIn: [Swarnima Tripathi](https://www.linkedin.com/in/tswarnima/)
+- 💼 LinkedIn: [Swarnima](https://www.linkedin.com/in/tswarnima/)
 
 ---
 
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,c,java,python,react,nodejs,express,mongodb,mysql,django,arduino,postman,git,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,react,nodejs,express,mysql,django,postman,git,github,photoshop" />
 </p>
 
 ---

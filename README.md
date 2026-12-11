@@ -43,7 +43,7 @@
 ### 🏆 GitHub Profile Trophy
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=swar-4nima&theme=tokyonight&margin-w=10&margin-h=15&row=2&column=3" />
+  <img src="https://github-profile-trophy.vercel.app/?username=tswarnima&theme=tokyonight&margin-w=10&margin-h=15&row=2&column=3" />
 </p>
 
 ---
@@ -51,12 +51,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=swar-4nima&show_icons=true&theme=radical&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tswarnima&show_icons=true&theme=radical&hide_border=true" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com?user=swar-4nima&theme=radical&hide_border=true" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swar-4nima&layout=compact&theme=radical&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tswarnima&layout=compact&theme=radical&hide_border=true" width="48%" />
 </p>
 
 ---
